@@ -68,7 +68,7 @@ End Prop_5_4_1.
 ## Exercise 5.9.2 (Proposition 5.8.1)<hint title="💡 Hint">At some point you may need to help Waterproof with small steps, for instance rewriting explicitly as in:
 
 ```
-It holds that (& dist(a(n), p) = dist(a((n-k) + k)%nat, p) = dist(a_shift(n - k)%nat, p)).
+It holds that that (& dist(a(n), p) = dist(a((n-k) + k)%nat, p) = dist(a_shift(n - k)%nat, p)).
 ```
 (Note that the above line only holds in a particular place in the proof, given certain choices made earlier).</hint>
 ```coq
