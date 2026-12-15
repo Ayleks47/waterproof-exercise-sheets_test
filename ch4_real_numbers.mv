@@ -35,7 +35,7 @@ Set Bullet Behavior "Waterproof Relaxed Subproofs".
 ## Exercise 4.9.1
 ```coq
 Lemma ex_4_9_1 : ∀ a ∈ ℝ, ∀ b ∈ ℝ, a < b ⇒
-    a,b is the the infimum of [a,b).
+    a,b is the infimum of [a,b).
 Proof.
 ```
 <input-area>
